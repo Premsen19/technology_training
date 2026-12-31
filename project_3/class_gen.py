@@ -74,3 +74,6 @@ print("Answer out loud before writing any code:")
 print("  1. How many columns are text? How many are numbers?")
 print("  2. Which column would you sort by to find the topper?")
 print("  3. Is StudyHours ever negative? What could that mean?")
+
+
+print("This is premsen")
